@@ -1,0 +1,19 @@
+.expertise {
+  padding: 100px 80px;
+  background-color:rgb(237, 237, 224);
+  text-align: center;
+}
+
+.expertise h2 {
+  color: var(--purple);
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+}
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}

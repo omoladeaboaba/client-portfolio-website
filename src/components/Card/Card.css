@@ -1,0 +1,29 @@
+.service-card {
+  background-color: var(--lavender);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.service-card .icon {
+  font-size: 2rem;
+  color: var(--green);
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  color: var(--purple);
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  color: var(--green);
+  line-height: 1.6;
+}

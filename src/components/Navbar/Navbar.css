@@ -1,0 +1,116 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  background: var(--purple);
+  height: 80px;
+  padding: 0 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: beige;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-links li a {
+  position: relative;
+  font-weight: 500;
+  color: beige;
+}
+
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background-color: beige;
+  transition: width 0.3s ease;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+.hamburger {
+  display: none;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.hamburger img {
+  width: 28px;
+  height: 28px;
+}
+
+
+.overlay {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .hamburger {
+    display: block;
+  }
+
+  /* Overlay for clicking outside */
+  .overlay {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.3);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    z-index: 998;
+  }
+
+  .overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  /* Mobile nav */
+  /* .nav-links {
+    position: fixed;
+    top: 0;
+    right: -250px; 
+    height: 100vh;
+    width: 220px;
+    background-color: var(--purple);
+    flex-direction: column;
+    padding: 80px 20px;
+    gap: 25px;
+    list-style: none;
+    transition: right 0.3s ease;
+    z-index: 999;
+    border-radius: 0 0 0 20px;
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  .nav-links li a {
+    font-size: 1.2rem;
+    color: beige;
+  }
+
+  .nav-links li a::after {
+    display: none;
+  } */
+} 

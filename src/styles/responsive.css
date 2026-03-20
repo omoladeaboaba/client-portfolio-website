@@ -1,0 +1,133 @@
+
+body, html {
+  overflow-x: hidden;
+}
+
+section, .about-container, .bio-container, .media-container {
+  max-width: 100%;
+  box-sizing: border-box;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-text p {
+    font-size: 0.95rem;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero-visual img {
+    width: 100%;
+    max-width: 280px;
+    margin-top: 30px;
+  }
+}
+
+
+@media (max-width: 900px) {
+  .bio-container,
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 30%;
+  }
+
+  .bio-text,
+  .about-text {
+    max-width: 100%;
+  }
+
+  .bio-text h2,
+  .about-text h2 {
+    font-size: 2rem;
+  }
+
+  .timeline-content {
+    margin-left: 25px;
+  }
+
+  .about-timeline::before {
+    left: 7px;
+  }
+
+  .bio-image img,
+  .about-image img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: auto;
+  }
+}
+
+@media (max-width: 900px) {
+  .media {
+    padding: 60px 20px;
+  }
+
+  .media h2 {
+    font-size: 2rem;
+  }
+
+  .media-container {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .media-card {
+    max-width: 90%;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+}
+
+
+@media (max-width: 600px) {
+  section {
+    padding: 40px 15px;
+  }
+
+  .hero-text h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-text p,
+  .bio-text p,
+  .about-text p,
+  .media-card p {
+    font-size: 0.9rem;
+  }
+
+  .btn {
+    font-size: 0.85rem;
+    padding: 10px 22px;
+  }
+}
